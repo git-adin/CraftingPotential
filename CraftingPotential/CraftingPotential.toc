@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: CraftingPotential
+## Notes: Compare auction and disenchanting profit for profession recipes.
+## Version: 0.1.3
+## X-License: GPL-3.0-or-later
+## OptionalDeps: AuctionPriceLite, Auctionator, TradeSkillMaster, Auc-Advanced
+## SavedVariablesPerCharacter: CraftingPotentialSettings
+
+Prices.lua
+Disenchant.lua
+Profit.lua
+RecipeData.lua
+WritItems.lua
+Window.lua
+Core.lua
